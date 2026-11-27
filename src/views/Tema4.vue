@@ -323,8 +323,11 @@
             .col-lg-9.ml-11
               p.mb-1.fw-bold Ejemplo aplicado
               p.mb-0 En una máquina industrial pueden existir dos condiciones de seguridad:
-              p.mb-0 Sensor A: protección cerrada.
-              p.mb-0 Sensor B: operador autorizado.
+              ul.mb-0(style="list-style-type: disc; padding-left: 1.5rem;")
+                li
+                  p.mb-0 Sensor A: protección cerrada.
+                li  
+                  p.mb-0 Sensor B: operador autorizado.
               p.mb-0 La máquina podrá iniciar únicamente cuando ambas condiciones estén activas.
               p.mb-0.text-bold La lógica sería: Protección cerrada AND operador autorizado → habilitación de máquina
 
@@ -394,10 +397,10 @@
             .bg-color-02.p-3.br-15.text-center
               p.mb-0.fw-bold Circuito de control
           .col-sm-auto.text-center
-            span.fw-bold de
+            span.fw-bold y
           .col-sm-auto
             .bg-color-02.p-3.br-15.text-center
-              p.mb-0.fw-bold Circuito controlado
+              p.mb-0.fw-bold circuito controlado
 
     separador
 

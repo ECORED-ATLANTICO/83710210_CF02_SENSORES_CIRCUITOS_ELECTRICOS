@@ -36,7 +36,7 @@
         figure
           img(src="@/assets/curso/tema1/img05.png", data-aos="zoom-in")
       .col-lg-8.order-2.order-lg-1
-        p.mb-3 Para comprender el acondicionamiento de señales es necesario diferenciar los elementos que participan en la obtención y tratamiento de la información.
+        p.mb-3 Para comprender el acondicionamiento de señales, es necesario diferenciar los elementos que participan en la obtención y tratamiento de la información.
         TabsA.color-acento-botones
           .tarjeta.color-acento-botones--borde.p-4(titulo="El sensor")
             p.mb-0 Permite captar el valor de una variable del proceso y generar una señal de salida. De acuerdo con el material de formación, el sensor recibe la magnitud física y proporciona la información al transductor.
@@ -146,7 +146,7 @@
           .bg-color-01.p-4.br-15.mb-3
             p.mb-0 Esta relación permite determinar el comportamiento de diferentes elementos dentro de un circuito y comprender cómo una modificación en alguno de sus parámetros puede afectar las condiciones eléctricas de la señal.
 
-          p.mb-3 El material de formación relacionado con el acondicionamiento inicia precisamente con los conceptos de corriente eléctrica y Ley de Ohm antes de abordar los circuitos utilizados para el tratamiento de señales. 
+          p.mb-3 El material de formación relacionado con el acondicionamiento inicia precisamente con los conceptos de corriente eléctrica y ley de Ohm antes de abordar los circuitos utilizados para el tratamiento de señales. 
 
           p.mb-0 En el contexto de la instrumentación, estos principios permiten analizar circuitos empleados para adaptar señales provenientes de sensores.
 

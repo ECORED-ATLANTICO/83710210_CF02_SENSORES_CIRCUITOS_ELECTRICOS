@@ -156,11 +156,18 @@
             .col-lg-9.ml-11
               p.mb-1.fw-bold Ejemplo aplicado
               p.mb-0 Supóngase un sistema encargado de detectar la presencia de una pieza en una banda transportadora.
-              p.mb-0 Cuando la pieza no está presente.
-              p.mb-0 Cuando la pieza está presente.
-              p.mb-0 La señal puede utilizarse posteriormente para activar una determinada acción del sistema.
-              p.mb-0.text-bold La señal binaria permite representar condiciones del proceso mediante estados que pueden ser interpretados por los circuitos electrónicos.
-
+              ul.mb-2(style="list-style-type: disc; padding-left: 1.5rem;")
+                li
+                  p.mb-0 Cuando la pieza no está presente:
+                  p.mb-0.fw-bold  Sensor = 0
+                li
+                  p.mb-0 Cuando la pieza está presente:
+                  p.mb-0.fw-bold  Sensor = 1
+                li
+                  p.mb-0 Cuando la pieza no está presente, la señal puede utilizarse posteriormente para activar una determinada acción del sistema.
+                li
+                  p.mb-0.fw-bold La señal binaria permite representar condiciones del proceso mediante estados que pueden ser interpretados por los circuitos electrónicos.
+             
       separador
 
       #t_2_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -287,10 +294,15 @@
               p.mb-0.text-bold Captación → acondicionamiento → conversión → procesamiento
 
       .col-lg-6.mb-0.mb-lg-0
-        p.mb-0 La captación obtiene la información de la variable.
-        p.mb-0 El acondicionamiento prepara la señal.
-        p.mb-0 La conversión transforma la información análoga en una representación digital.
-        p.mb-0 El procesamiento utiliza el resultado de la conversión.
+        ul.mb-2(style="list-style-type: disc; padding-left: 1.5rem;")
+          li
+            p.mb-0 La captación obtiene la información de la variable.
+          li
+            p.mb-0 El acondicionamiento prepara la señal.
+          li
+            p.mb-0 La conversión transforma la información análoga en una representación digital.
+          li
+            p.mb-0 El procesamiento utiliza el resultado de la conversión.
 
     .row.align-items-center.mb-4(data-aos="fade-right")
       .col-lg-10.mx-auto

@@ -310,57 +310,55 @@ export default {
   referencias: [
     {
       referencia:
-        'Creus Solé, A. (2011). <em>Instrumentación industrial</em> (8.ª ed.). Marcombo.',
+        'Creus Solé, A. (2011). Instrumentación industrial (8.ª ed.). Marcombo.',
     },
     {
-      referencia:
-        'Fluke Corporation. (s. f.). <em>Guide to signal conditioning</em>.',
+      referencia: 'Fluke Corporation. (s. f.). Guide to signal conditioning.',
       link: 'https://www.fluke.com/en-us/learn/blog/calibration/signal-conditioning-ensures-measurement-accuracy',
     },
     {
-      referencia:
-        'National Instruments. (s. f.). <em>Signal conditioning</em>.',
+      referencia: 'National Instruments. (s. f.). Signal conditioning.',
       link: 'https://education.ni.com/teach/resources/953/signal-conditioning',
     },
     {
       referencia:
-        'National Instruments. (s. f.). <em>Student projects for measurements and instrumentation</em>.',
+        'National Instruments. (s. f.). Student projects for measurements and instrumentation.',
       link: 'https://education.ni.com/teach/resources/1014/student-projects-for-measurements-and-instrumentation',
     },
     {
       referencia:
-        'National Instruments. (s. f.). <em>Engineer’s guide to the digitization of analog signals</em>.',
+        'National Instruments. (s. f.). Engineer’s guide to the digitization of analog signals.',
       link: 'https://download.ni.com/evaluation/daq/NI_Engineers_Guide_to_Digitization.pdf',
     },
     {
       referencia:
-        'National Instruments. (2026). <em>Cómo escoger el hardware DAQ adecuado para su sistema de medidas</em>.',
+        'National Instruments. (2026). Cómo escoger el hardware DAQ adecuado para su sistema de medidas.',
       link: 'https://www.ni.com/es/shop/data-acquisition/how-to-choose-the-right-daq-hardware-for-your-measurement-system.html',
     },
     {
       referencia:
-        'National Instruments. (2026). <em>Ventajas de la conversión analógica a digital Delta-Sigma</em>.',
+        'National Instruments. (2026). Ventajas de la conversión analógica a digital Delta-Sigma.',
       link: 'https://www.ni.com/es/shop/data-acquisition/benefits-of-delta-sigma-analog-to-digital-conversion.html',
     },
     {
       referencia:
-        'Pallàs Areny, R. (2005). <em>Sensores y acondicionadores de señal</em> (4.ª ed.). Marcombo.',
+        'Pallàs Areny, R. (2005). Sensores y acondicionadores de señal (4.ª ed.). Marcombo.',
     },
     {
       referencia:
-        'Seippel, R. G. (1977). <em>Fundamentos de electricidad: Principios de electricidad, electrónica, control y ordenadores</em>. Reverté.',
+        'Seippel, R. G. (1977). Fundamentos de electricidad: Principios de electricidad, electrónica, control y ordenadores. Reverté.',
     },
     {
       referencia:
-        'Servicio Nacional de Aprendizaje (SENA). (2026). <em>Componente formativo CF02: Acondicionamiento de señales y sistemas básicos de control</em>. SENA.',
+        'Servicio Nacional de Aprendizaje (SENA). (2026). Componente formativo CF02: Acondicionamiento de señales y sistemas básicos de control. SENA.',
     },
     {
       referencia:
-        'Servicio Nacional de Aprendizaje (SENA). (2026). <em>Material de formación: Acondicionamiento de señales</em>. SENA.',
+        'Servicio Nacional de Aprendizaje (SENA). (2026). Material de formación: Acondicionamiento de señales. SENA.',
     },
     {
       referencia:
-        'Servicio Nacional de Aprendizaje (SENA). (2026). <em>Material de formación: Sistemas electrónicos básicos de control</em>. SENA.',
+        'Servicio Nacional de Aprendizaje (SENA). (2026). Material de formación: Sistemas electrónicos básicos de control. SENA.',
     },
   ],
   creditos: [

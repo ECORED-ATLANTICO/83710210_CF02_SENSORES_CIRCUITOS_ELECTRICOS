@@ -36,7 +36,7 @@
                 img(src="@/assets/curso/tema3/img02.png", alt="")
             .crd_hover_txt--body
               h4.mb-3.text-center La corriente eléctrica
-              p.mb-0 Corresponde al movimiento ordenado de cargas eléctricas a través de un material conductor. Para que exista corriente debe establecerse una condición que permita el desplazamiento de las cargas dentro del circuito.
+              p.mb-0 Corresponde al movimiento ordenado de cargas eléctricas a través de un material conductor. Para que exista corriente, debe establecerse una condición que permita el desplazamiento de las cargas dentro del circuito.
 
         .col-xl-4.col-lg-6.col-md-12.col-12.mb-4.mb-xl-0
           .crd_hover_txt(data-aos="flip-left").tarjeta
@@ -253,13 +253,13 @@
           ul.lista-ul.mb-0
             li.d-flex.mb-2
               span.fw-bold.me-2 →
-              span.fw-bold Circuito de acondicionamiento
+              span.fw-bold Circuito de acondicionamiento.
             li.d-flex.mb-2
               span.fw-bold.me-2 →
-              span.fw-bold Señal adaptada
+              span.fw-bold Señal adaptada.
             li.d-flex.mb-0
               span.fw-bold.me-2 →
-              span.fw-bold Conversión o procesamiento
+              span.fw-bold Conversión o procesamiento.
 
         .col-lg-6.mb-0.mb-lg-0
           .bg-color-08.p-4.br-15
