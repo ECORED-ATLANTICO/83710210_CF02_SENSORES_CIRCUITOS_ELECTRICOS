@@ -17,10 +17,10 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Acondicionamiento y control',
+      tema: 'Misión acondicionamiento: de la señal al control',
       titulo: 'Cuestionario',
       introduccion:
-        '<b>Objetivo:</b> evaluar y reforzar su capacidad para identificar los conceptos relacionados con la medición, los sensores, los transductores, las señales, el acondicionamiento de señales y los sistemas electrónicos básicos de control, aplicados a procesos industriales.',
+        '<b>Objetivo:</b> evaluar y reforzar su capacidad para identificar los principios del acondicionamiento de señales, la conversión y representación digital, los circuitos eléctricos básicos y los elementos de los sistemas automáticos de control, aplicados a procesos industriales.',
       barajarPreguntas: true,
       titulo_aprobado: '¡EXCELENTE!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -31,675 +31,657 @@ export default {
       preguntas: [
         {
           id: 1,
-          texto: '¿En qué consiste la medición en un entorno industrial?',
+          texto:
+            '¿Cuál es el propósito principal del acondicionamiento de señales provenientes de sensores?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'En comparar una variable física con una unidad de medida estándar.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'En eliminar la corriente de los circuitos de control.',
+                'Eliminar la información relacionada con la variable física.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Adaptar las características de la señal para facilitar su adquisición y procesamiento.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'En sustituir la señal del sensor por una fuente fija.',
+              texto: 'Reemplazar el sensor por un elemento de actuación.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'En cambiar la frecuencia de trabajo de los actuadores.',
+              texto: 'Convertir todas las señales en señales de potencia.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Correcto. La medición es el proceso mediante el cual se determina el valor de una variable física comparándola con un patrón o unidad de medida preestablecida.',
+            'El acondicionamiento adapta la señal proveniente del sensor para que pueda ser adquirida, interpretada y utilizada por el sistema electrónico.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 2,
           texto:
-            '¿Cuál de los siguientes conceptos corresponde a una característica relacionada con la medición?',
-          imagen: '@/assets/actividad/imagen2.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Exactitud.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Aislamiento.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Programación.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Conmutación.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Muy bien. La exactitud es una característica importante para determinar qué tan cercana es una medición al valor real de la variable.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 3,
-          texto:
-            '¿Cuál es la función principal de un sensor en un proceso industrial?',
-          imagen: '@/assets/actividad/imagen3.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Generar únicamente señales digitales.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto:
-                'Detectar una variable física y proporcionar información sobre ella.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Sustituir todos los elementos de control.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Aumentar automáticamente la potencia del circuito.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Correcto. El sensor permite captar información relacionada con una variable física presente en un proceso.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 4,
-          texto:
-            '¿Cuál de las siguientes opciones corresponde a una variable física susceptible de ser medida en la industria?',
-          imagen: '@/assets/actividad/imagen4.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Temperatura.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Programa informático.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Contraseña.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Nombre del operador.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Correcto. La temperatura es una variable física que puede ser detectada y medida mediante sensores.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 5,
-          texto: '¿A qué se refiere el rango de un instrumento de medición?',
-          imagen: '@/assets/actividad/imagen5.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'La velocidad de comunicación del sensor.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'El intervalo de valores que puede medir el instrumento.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'La cantidad de cables utilizados.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'El tamaño físico del sensor.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Muy bien. El rango establece los límites inferior y superior dentro de los cuales un instrumento puede realizar una medición.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿En qué consiste el proceso de captación dentro de un sistema de medición?',
-          imagen: '@/assets/actividad/imagen6.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'La identificación y adquisición de una variable del proceso.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'La eliminación de todos los componentes eléctricos.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'La programación del operador.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'El aumento de la temperatura del proceso.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Correcto. La captación permite obtener información de una variable física mediante los elementos destinados para su medición.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 7,
-          texto:
-            '¿Cuál es la función principal de un transductor en un sistema electrónico?',
-          imagen: '@/assets/actividad/imagen7.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Transformar una forma de energía o señal en otra.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Eliminar la variable que se desea medir.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Sustituir el sistema de alimentación eléctrica.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Desconectar automáticamente todos los sensores.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Muy bien. El transductor permite transformar una magnitud o forma de energía en una señal que pueda ser utilizada por el sistema.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 8,
-          texto:
-            '¿Cuál de las siguientes afirmaciones describe mejor a una señal analógica?',
-          imagen: '@/assets/actividad/imagen8.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Solo puede tener los valores cero y uno.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto:
-                'Puede representar valores variables dentro de un intervalo.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'No puede ser medida por sensores.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Siempre corresponde a una señal binaria.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Correcto. Una señal analógica puede variar de manera continua y representar diferentes valores de una variable física.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 9,
-          texto: '¿Cuál es la característica principal de una señal binaria?',
-          imagen: '@/assets/actividad/imagen9.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Tener infinitos estados posibles.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Representar dos estados o valores.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Ser exclusivamente una señal de temperatura.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'No poder utilizarse en sistemas electrónicos.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Correcto. Las señales binarias utilizan dos estados para representar información, comúnmente asociados con los valores 0 y 1.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 10,
-          texto:
-            '¿Cuál es la finalidad del acondicionamiento de señal en un circuito industrial?',
-          imagen: '@/assets/actividad/imagen10.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Adaptar una señal para que pueda ser procesada adecuadamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Eliminar completamente la información del sensor.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Sustituir la variable física del proceso.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Impedir la adquisición de señales.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Muy bien. El acondicionamiento adapta las señales provenientes de sensores para facilitar su adecuada adquisición y procesamiento.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 11,
-          texto:
-            '¿Por qué es indispensable el acondicionamiento de la señal antes de su procesamiento digital?',
+            'En la cadena de adquisición de información, ¿qué función cumple el transductor?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'Porque todas las señales tienen automáticamente las condiciones requeridas por el procesador.',
+                'Captar directamente todas las variables del proceso sin generar señales.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Porque algunas señales pueden ser demasiado pequeñas, demasiado grandes o no cumplir los requerimientos eléctricos del procesador.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Porque los sensores no producen ningún tipo de señal.',
+              texto: 'Almacenar los datos del sistema de control.',
               esCorrecta: false,
             },
             {
+              id: 'c',
+              texto:
+                'Transformar una señal de entrada relacionada con cantidades físicas en una señal de salida, modificada o no.',
+              esCorrecta: true,
+            },
+            {
               id: 'd',
-              texto: 'Porque el procesador no necesita recibir información.',
+              texto: 'Ejecutar la acción final sobre el proceso.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Correcto. El acondicionamiento permite adaptar las señales para que puedan ser captadas correctamente por el elemento procesador.',
+            'Muy bien. El transductor recibe una señal relacionada con una o más cantidades físicas y la convierte en una señal de salida.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
-          id: 12,
+          id: 3,
           texto:
-            '¿Cuál es la función del conversor análogo-digital (ADC) en la adquisición de datos?',
+            '¿Por qué puede ser necesario acondicionar una señal antes de enviarla al procesador?',
+          imagen: '@/assets/actividad/imagen1.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Porque puede ser demasiado pequeña, demasiado grande o no cumplir los requerimientos eléctricos del procesador.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Porque los sensores no generan señales eléctricas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Porque el procesador solo trabaja con señales mecánicas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Porque toda señal debe eliminarse antes de procesarse.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Algunas señales no presentan inicialmente las condiciones eléctricas requeridas, por lo que deben adaptarse antes de su procesamiento.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 4,
+          texto: '¿Qué permite obtener un divisor de voltaje?',
+          imagen: '@/assets/actividad/imagen1.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Una corriente constante sin relación con las resistencias.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Una señal binaria a partir de cualquier variable física.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Una tensión de salida a partir de una tensión de entrada y elementos resistivos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'La activación automática de un relé.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Muy bien. El divisor de voltaje utiliza elementos resistivos para obtener una tensión de salida cuyo valor depende de la relación entre las resistencias.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 5,
+          texto:
+            '¿En qué situación resulta especialmente útil el puente de Wheatstone dentro del acondicionamiento de señales?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Convertir valores analógicos en códigos binarios.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Convertir códigos binarios en señales mecánicas.',
+              texto:
+                'Cuando se requiere convertir directamente una señal digital en una señal de voz.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Cuando se trabaja con sensores cuya resistencia cambia por una variación de la variable física.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'Eliminar las señales provenientes de sensores.',
+              texto:
+                'Cuando se necesita eliminar la resistencia de un circuito.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Aumentar la temperatura del proceso.',
+              texto: 'Cuando se desea sustituir el sistema de procesamiento.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Muy bien. El conversor análogo-digital toma valores analógicos y los transforma en códigos binarios para facilitar su procesamiento electrónico.',
+            'El puente de Wheatstone permite relacionar variaciones de resistencia con una respuesta eléctrica medible, útil en sensores cuya resistencia cambia con la variable física.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
-          id: 13,
+          id: 6,
           texto:
-            'En la estructura de un sistema de medición, ¿qué papel desempeña el sensor?',
+            '¿Cuál es la diferencia principal entre una señal análoga y una señal digital?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'La señal análoga utiliza únicamente dos estados y la digital varía continuamente.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Ambas representan información exclusivamente mediante valores continuos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'La señal análoga es continua y la digital utiliza valores discretos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto:
+                'La señal digital no puede ser procesada por circuitos electrónicos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Muy bien. La señal análoga puede asumir diferentes valores dentro de un intervalo, mientras que la digital representa información mediante valores discretos.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 7,
+          texto:
+            'En un sistema digital, ¿qué representan generalmente los niveles lógicos 0 y 1?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Estado bajo y estado alto, respectivamente.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Dos valores de temperatura.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La tensión de entrada y la resistencia de salida.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Dos señales análogas continuas.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Los niveles lógicos permiten representar estados: el 0 corresponde al estado bajo y el 1 al estado alto.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 8,
+          texto:
+            '¿Qué característica distingue al sistema binario del sistema decimal?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Utiliza diez símbolos, del 0 al 9.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Utiliza únicamente los símbolos 0 y 1.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Representa exclusivamente valores negativos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'No permite representar medidas.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Muy bien. El sistema binario utiliza dos símbolos, 0 y 1, que corresponden a los estados lógicos empleados por los sistemas electrónicos digitales.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 9,
+          texto: '¿Cuál es la función de un conversor análogo-digital (ADC)?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'Captar información relacionada con la variable física del proceso.',
+                'Transformar una señal análoga en una representación digital.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Realizar únicamente operaciones matemáticas.',
+              texto: 'Convertir códigos binarios en movimiento mecánico.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Sustituir al procesador electrónico.',
+              texto: 'Eliminar las variaciones de la variable física.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Eliminar el circuito de acondicionamiento.',
+              texto: 'Aumentar la potencia de todos los sensores.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Correcto. El sensor constituye uno de los elementos que permiten obtener información de las variables presentes en el proceso.',
+            'El ADC transforma la señal análoga en una representación digital que puede ser procesada por un sistema electrónico.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
-          id: 14,
+          id: 10,
           texto:
-            '¿Cuál es la secuencia lógica general en la adquisición de señales de un proceso?',
+            '¿Qué determina la resolución de un conversor análogo-digital?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'La cantidad de sensores conectados al circuito.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'La velocidad de movimiento del elemento de actuación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'La capacidad para diferenciar distintos niveles de la señal de entrada.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'El número de relés instalados en el sistema.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Muy bien. La resolución determina cuántos niveles distintos puede representar el conversor; una mayor cantidad de bits permite representar más niveles.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 11,
+          texto:
+            'Según la Ley de Ohm, ¿cuál es la relación entre tensión, corriente y resistencia?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'V = I × R.', esCorrecta: true },
+            { id: 'b', texto: 'V = I + R.', esCorrecta: false },
+            { id: 'c', texto: 'I = V × R.', esCorrecta: false },
+            { id: 'd', texto: 'R = V × I.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'La Ley de Ohm establece que la tensión eléctrica es igual al producto de la corriente por la resistencia.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 12,
+          texto:
+            'En un divisor de tensión con dos resistencias iguales, si la tensión de entrada es de 10 V, ¿qué tensión de salida se obtiene según el ejemplo del componente?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: '10 V.', esCorrecta: false },
+            { id: 'b', texto: '2 V.', esCorrecta: false },
+            { id: 'c', texto: '5 V.', esCorrecta: true },
+            { id: 'd', texto: '20 V.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Muy bien. Cuando las dos resistencias tienen el mismo valor, la tensión se divide en partes iguales; para una entrada de 10 V, la salida es de 5 V.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 13,
+          texto:
+            '¿Qué ocurre en un puente de Wheatstone cuando se presenta una variación de resistencia en el sensor?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Variable física → sensor → señal → procesamiento.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Procesador → variable física → sensor → eliminación.',
+              texto: 'Se elimina la señal de salida del circuito.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Puede producirse un desequilibrio del puente y una diferencia de potencial.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'Señal → variable física → eliminación → sensor.',
+              texto:
+                'El sistema convierte automáticamente la resistencia en una señal de voz.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Actuador → sensor → variable → desconexión.',
+              texto: 'Se desconectan todos los elementos electrónicos.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Correcto. En términos generales, el sensor permite captar la variable y generar una señal que posteriormente puede ser acondicionada y procesada.',
+            'La variación de resistencia puede generar un desequilibrio en el puente y una diferencia de potencial que sirve como información para el procesamiento.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 14,
+          texto:
+            'En un sistema automático de control, ¿cuál es la función del elemento de procesamiento?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Detectar directamente la variable física.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Preparar mecánicamente el producto.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Interpretar la señal y determinar la respuesta correspondiente.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Ejecutar por sí solo todas las acciones físicas.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Muy bien. El elemento de procesamiento interpreta la señal recibida y determina la respuesta que debe generar el sistema.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 15,
           texto:
-            '¿Cuál es el propósito central de la instrumentación industrial?',
+            '¿Cómo se expresa la relación básica entre las señales de entrada y salida de un sistema electrónico de control?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Salida → entrada → eliminación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Entrada → procesamiento → salida.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Procesamiento → sensor → variable física.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Actuación → entrada → desconexión.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'La señal de entrada es recibida por el sistema, se procesa y da lugar a una señal de salida como respuesta.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Cuándo se activa la salida de una compuerta lógica AND de dos entradas?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Cuando ambas entradas están en estado lógico 1.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Cuando al menos una entrada está en estado lógico 1.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Cuando las dos entradas están en estado lógico 0.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Cuando no recibe ninguna entrada.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Muy bien. La salida de una compuerta AND se activa únicamente cuando todas sus entradas se encuentran activas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
+        },
+        {
+          id: 17,
+          texto: '¿Qué condición activa la salida de una compuerta lógica OR?',
           imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
+              texto: 'Únicamente cuando todas las entradas están en 0.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
               texto:
-                'Medir y controlar variables que intervienen en los procesos industriales.',
+                'Cuando al menos una de las entradas presenta el estado 1.',
               esCorrecta: true,
             },
             {
-              id: 'b',
-              texto: 'Eliminar todos los sensores de una industria.',
-              esCorrecta: false,
-            },
-            {
               id: 'c',
-              texto: 'Sustituir la producción industrial.',
+              texto: 'Solo cuando las entradas tienen valores diferentes.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Evitar el uso de sistemas electrónicos.',
+              texto: 'Cuando se elimina la señal de entrada.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Muy bien. La instrumentación permite obtener información de las variables del proceso y contribuir a su control.',
+            'La compuerta OR genera una salida activa cuando una o ambas entradas presentan el estado lógico 1.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 16,
-          texto:
-            '¿Qué beneficio aporta el procesamiento de datos obtenidos por los sensores?',
-          imagen: '@/assets/actividad/imagen6.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Tomar decisiones relacionadas con el comportamiento del proceso.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Eliminar la medición de las variables.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Desconectar permanentemente los dispositivos.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Evitar el procesamiento de señales.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Correcto. La información captada por los sensores puede ser procesada para establecer acciones de control sobre el proceso.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
-        },
-        {
-          id: 17,
-          texto:
-            '¿Cuál de los siguientes elementos forma parte de los sistemas electrónicos básicos de control?',
-          imagen: '@/assets/actividad/imagen7.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Compuerta lógica.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Documento administrativo.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Inventario de productos.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Manual de funciones.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto:
-            'Correcto. Las compuertas lógicas hacen parte de los elementos utilizados en sistemas electrónicos básicos de control.',
-          mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 18,
           texto:
-            '¿Qué dispositivo permite representar valores continuos mediante códigos binarios en un sistema de control?',
-          imagen: '@/assets/actividad/imagen8.png',
+            '¿Cuál es la función de un relé dentro de un sistema de control?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Un conversor análogo-digital.',
-              esCorrecta: true,
+              texto: 'Convertir una señal análoga en un código binario.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Un interruptor mecánico únicamente.',
+              texto: 'Medir directamente la temperatura del proceso.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Una señal de voz.',
+              texto: 'Eliminar la necesidad de circuitos de salida.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Un elemento de protección personal.',
-              esCorrecta: false,
+              texto:
+                'Relacionar un circuito de control con otro circuito que se requiere activar o desactivar.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto:
-            'Muy bien. El conversor análogo-digital permite representar valores analógicos mediante códigos binarios.',
+            'Muy bien. El relé funciona como interfaz entre el circuito de control y otro circuito, mediante una bobina que modifica la posición de sus contactos.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 19,
           texto:
-            '¿Cuál es el criterio fundamental para la selección adecuada de un sensor en la industria?',
-          imagen: '@/assets/actividad/imagen9.png',
+            'En el ejemplo de una máquina que requiere protección cerrada y operador autorizado, ¿qué condición lógica permite habilitarla?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Obtener información pertinente sobre la variable que se desea medir.',
-              esCorrecta: true,
+              texto: 'Sensor A = 1 OR Sensor B = 1.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Eliminar la necesidad de controlar el proceso.',
+              texto: 'Sensor A = 0 AND Sensor B = 0.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Evitar cualquier tipo de procesamiento electrónico.',
-              esCorrecta: false,
+              texto: 'Sensor A = 1 AND Sensor B = 1.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Convertir automáticamente toda señal en potencia.',
+              texto: 'Sensor A = 0 OR Sensor B = 0.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Correcto. La selección del sensor debe responder a la variable que se desea captar y a las condiciones del proceso.',
+            'La máquina puede iniciar únicamente cuando las dos condiciones están activas: protección cerrada y operador autorizado.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
         },
         {
           id: 20,
           texto:
-            'En conjunto, ¿cuál es la utilidad del sistema de adquisición de señales y control en una planta industrial?',
-          imagen: '@/assets/actividad/imagen10.png',
+            '¿Cuál secuencia representa la integración de sensores y sistemas electrónicos de control desde la captación hasta la acción?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Obtener información del proceso y utilizarla para establecer acciones de control.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Eliminar las variables del proceso.',
+              texto: 'Actuación → control → sensor → variable física.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Variable física → sensor → acondicionamiento → procesamiento → control → actuación.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'Impedir la comunicación entre los dispositivos.',
+              texto: 'Procesamiento → variable física → desconexión → sensor.',
               esCorrecta: false,
             },
             {
               id: 'd',
               texto:
-                'Sustituir todos los componentes electrónicos por elementos mecánicos.',
+                'Conversión → eliminación de señal → actuación → captación.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            '¡Excelente! La adquisición de señales mediante sensores permite obtener información del proceso y utilizarla como base para implementar sistemas electrónicos básicos de control.',
+            '¡Excelente! La secuencia integra la captación de la variable, la adaptación y el procesamiento de la señal, la decisión de control y la actuación sobre el proceso.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
+            'Revise nuevamente el contenido del componente formativo y vuelva a intentarlo.',
         },
       ],
+      mensaje_final_aprobado:
+        '¡Excelente! Ha superado la actividad y demuestra sólidos conocimientos sobre el acondicionamiento de señales, la conversión y representación digital, los circuitos eléctricos y los sistemas automáticos de control.',
+      mensaje_final_reprobado:
+        'No ha superado la actividad. Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
     },
   }),
 }
